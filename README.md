@@ -113,38 +113,3 @@ ProjetoIntegrador-I/
 ├── requirements.txt
 ├── README.md
 └── LICENSE
-```
-
-## Setup local
-
-1. **Clone o repositório**
-   ```bash
-   git clone https://github.com/AndreyFernandes-NP/ProjetoIntegrador-I.git
-   cd ProjetoIntegrador-I
-   ```
-2. **Crie um virtual environment**
-   ```bash
-   python -m venv env
-   ```
-3. **Ative o ambiente virtual**
-   ```bash
-   env/Scripts/activate.bat
-   ```
-4. **Instale as dependências**
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. **Execute nosso programa**
-   ```bash
-   python -m src
-   ```
-
-## Organização do projeto
-
-A documentação e o desenvolvimento são organizados em frentes principais:
-
-- `docs/`: documentação do projeto, dados, arquitetura, pipeline e análise
-- `data/`: dados brutos, limpos, mapeamentos e bases processadas
-- `src/`: código de pipeline, transformação, validação e modelos de ML
-- `reports/`: resultados e métricas de experimentos
-- `notebooks/`: análises exploratórias e visualizações
